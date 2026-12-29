@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Francesca Yu 👋
 
-<!--
-**francesca-yui/francesca-yui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Multidisciplinary Visual & Digital Designer
 
-Here are some ideas to get you started:
+I'm a Visual & Graphic Designer based in Milan, Italy,
+with a background in fashion and accessories design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My professional experience combines visual communication,
+digital design, multimedia content and web design.
+
+I'm currently expanding my technical skills to bridge
+the gap between design and front-end development.
+
+## 🎨 Design & Creative Skills
+
+- Graphic Design
+- Visual Communication
+- Digital & Multimedia Design
+- Editorial & Print Design
+- UI Design
+- Motion Graphics
+- Generative AI
+
+## 💻 Web Development
+
+### Current skills
+
+- HTML
+- CSS
+- WordPress
+- Divi
+
+### Currently learning
+
+- JavaScript
+- React.js
+
+## 🛠️ Creative Tools
+
+- Adobe Creative Cloud
+- Figma
+- Canva
+- Microsoft Office
+
+## 🚀 Current Focus
+
+Building practical web development projects and exploring
+how design and technology can work together to create
+functional and engaging digital experiences.
+
+## 🔗 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/francesca-yui/)
+- [Behance](https://www.behance.net/yui8frances)
